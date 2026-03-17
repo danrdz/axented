@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@14 . --typescript --tailwind --eslint --app --src-dir=no --import-alias=\"@/*\" --no-git)",
+      "Bash(npx create-next-app@14 waitlist-tool --typescript --tailwind --eslint --app --src-dir=no --import-alias=\"@/*\" --no-git)",
+      "Bash(npx create-next-app@14 waitlist-tool --typescript --tailwind --eslint --app --no-src-dir --import-alias=\"@/*\" --no-git --yes)",
+      "Bash(cp -r waitlist-tool/. .)",
+      "Bash(rm -rf waitlist-tool)",
+      "Bash(cp -n README.md next-env.d.ts next.config.mjs package-lock.json package.json tailwind.config.ts tsconfig.json ../)",
+      "Bash(cp -rn app/. ../app/)",
+      "Bash(powershell -Command \"Get-ChildItem -Path waitlist-tool -Force | Where-Object { $_.Name -ne ''node_modules'' } | ForEach-Object { Move-Item -Path $_.FullName -Destination . -Force }\")",
+      "Bash(for f:*)",
+      "Bash(do cp:*)",
+      "Bash(done)",
+      "Bash(cp -rf app ../app)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest init --yes --defaults)"
+    ]
+  }
+}
